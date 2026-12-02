@@ -23,8 +23,8 @@ My hobby is solving object oriented programming exercises.
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 
-- I completed my internship @ CERTHE https://www.certh.gr/root.en.aspx
-- I’m currently developing AI applications
+- Working at @ CERTHE https://www.certh.gr/root.en.aspx
+- In my free time i develop AI applications
 - How to reach me: vasilismparmp@hotmail.gr
 
 Personal Website: [https://barmpagiannos.github.io/website/](https://barmpagiannos.github.io/my-website/)
